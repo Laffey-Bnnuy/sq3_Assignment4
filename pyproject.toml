@@ -21,6 +21,9 @@ dependencies = []
 [project.optional-dependencies]
 test = ["pytest>=7.4", "pytest-bdd>=7.0"]
 
+[project.scripts]
+movie-booking = "movie_booking.cli:main"
+
 [project.urls]
 Repository = "https://github.com/Laffey-Bnnuy/sq3_Assignment4"
 
