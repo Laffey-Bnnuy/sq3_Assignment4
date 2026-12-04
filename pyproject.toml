@@ -29,3 +29,7 @@ Repository = "https://github.com/Laffey-Bnnuy/sq3_Assignment4"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
